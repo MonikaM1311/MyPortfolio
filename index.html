@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monika's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-container" data-aos="zoom-in">
+                <div class="profile-image">
+                    <img src="/images/WhatsApp Image 2025-02-25 at 20.09.03_08aef3f5.jpg" alt="Monika M">
+                </div>
+            </div>
+            <h1 data-aos="fade-up" data-aos-delay="200">Monika M</h1>
+            <h2 data-aos="fade-up" data-aos-delay="400">B.Tech AI & Data Science Student</h2>
+            <p data-aos="fade-up" data-aos-delay="600">Passionate about Artificial Intelligence and Data Science</p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="800">
+                <button class="btn-primary" onclick="downloadResume()">
+                    <i class="fas fa-download"></i> Download Resume
+                </button>
+                <button class="btn-secondary" onclick="scrollToSection('contact')">
+                    <i class="fas fa-envelope"></i> Contact Me
+                </button>
+            </div>
+            <div class="social-links" data-aos="fade-up" data-aos-delay="1000">
+                <a href="www.linkedin.com/in/monikam1311" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/MonikaM1311" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="particles" id="particles"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p>I'm a passionate B.Tech AI & Data Science student at Sri Eshwar College of Engineering, currently in my second year (2024-2028). With a strong foundation in programming and a keen interest in artificial intelligence, I'm constantly exploring new technologies and working on innovative projects.</p>
+                    <p>My journey in tech has been marked by consistent learning and achievement, from winning paper presentations to developing AI-driven applications. I believe in the power of technology to solve real-world problems and am committed to making a positive impact through my work.</p>
+                </div>
+                <div class="stats-container" data-aos="fade-left">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="920">0</div>
+                        <div class="stat-label">Skillrack Problems</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="60">0</div>
+                        <div class="stat-label">LeetCode Solutions</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="4">0</div>
+                        <div class="stat-label">Major Projects</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="3">0</div>
+                        <div class="stat-label">Competition Wins</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Education</h2>
+            <div class="education-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="education-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="education-content">
+                    <h3>B.Tech in Artificial Intelligence & Data Science</h3>
+                    <h4>Sri Eshwar College of Engineering</h4>
+                    <p class="education-period">2024 - 2028</p>
+                    <p class="education-cgpa">CGPA: 7.8</p>
+                    <p>Currently pursuing my undergraduate degree with a focus on AI, machine learning, and data analytics. Actively participating in hackathons, paper presentations, and technical competitions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="project-front">
+                        <div class="project-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>My Awesome Food Store</h3>
+                        <p>Web Application</p>
+                    </div>
+                    <div class="project-back">
+                        <h3>My Awesome Food Store</h3>
+                        <p>A responsive food ordering website built with HTML, CSS, and JavaScript featuring modern UI/UX design and interactive elements.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://github.com/MonikaM1311/ADD-PROJECT" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="project-front">
+                        <div class="project-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <h3>Voice Assistant</h3>
+                        <p>Python Application</p>
+                    </div>
+                    <div class="project-back">
+                        <h3>Voice Assistant</h3>
+                        <p>An intelligent voice assistant built with Python that can perform various tasks through voice commands and natural language processing.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Speech Recognition</span>
+                            <span>NLP</span>
+                        </div>
+                        <a href="https://github.com/MonikaM1311/Voice_Assistant" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="project-front">
+                        <div class="project-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>LLM-Driven Web Assistant</h3>
+                        <p>AI Application</p>
+                    </div>
+                    <div class="project-back">
+                        <h3>LLM-Driven Web Assistant</h3>
+                        <p>A sophisticated web assistant powered by Large Language Models, capable of understanding and responding to complex user queries.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>LLM</span>
+                            <span>Web APIs</span>
+                        </div>
+                        <a href="https://github.com/MonikaM1311/NexiaAi" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="project-front">
+                        <div class="project-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Sentiment Analysis System</h3>
+                        <p>ML Application</p>
+                    </div>
+                    <div class="project-back">
+                        <h3>Hybrid Multi-Model Sentiment Analysis</h3>
+                        <p>Advanced sentiment analysis system combining multiple machine learning models for accurate emotion detection and text classification.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                            <span>NLP</span>
+                        </div>
+                        <a href="https://github.com/MonikaM1311/Multimodel-call-center" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Achievements</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="achievement-image">
+                        <img src="/images/SHREE SAKTHI 1st.jpg" alt="Inter0Fest Winner">
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Winner - Inter0Fest Paper Presentation</h3>
+                        <p class="achievement-date">November 2024</p>
+                        <p>First place in technical paper presentation competition showcasing innovative AI solutions.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="achievement-image">
+                        <img src="/images/Selfie Hackathon.jpg" alt="Hackathon Runner Up">
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Second Runner-Up - Self-E-Hackathon</h3>
+                        <p class="achievement-date">November 2024</p>
+                        <p>Secured third position in a competitive hackathon with innovative project development.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="achievement-image">
+                        <img src="/images/KONGU 3rd price.jpg" alt="Mescia Symposium">
+                    </div>
+                    <div class="achievement-content">
+                        <h3>Runner-Up - Mescia National Symposium</h3>
+                        <p class="achievement-date">February 2025</p>
+                        <p>Second place in national level technical symposium competition.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Skills</h2>
+            <div class="skills-container">
+                <div class="skills-category" data-aos="fade-right">
+                    <h3>Programming Languages</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">C</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C++</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-left">
+                    <h3>Web Technologies</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-up">
+                    <h3>Tools & Platforms</h3>
+                    <div class="tools-grid">
+                        <div class="tool-item">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-palette"></i>
+                            <span>Canva</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-video"></i>
+                            <span>Filmora</span>
+                        </div>
+                        <div class="tool-item">
+                            <i class="fas fa-film"></i>
+                            <span>DaVinci Resolve</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coding-profiles" data-aos="fade-up" data-aos-delay="400">
+                <h3>Coding Profiles</h3>
+                <div class="profiles-grid">
+                    <a href="https://www.skillrack.com/faces/resume.xhtml?id=514472&key=7f29645ac3f10b98ff8f5bfec7b9c3ba97a1bc36" class="profile-link">
+                        <i class="fas fa-code"></i>
+                        <span>Skillrack</span>
+                    </a>
+                    <a href="https://leetcode.com/u/Monika1311/" class="profile-link">
+                        <i class="fas fa-laptop-code"></i>
+                        <span>LeetCode</span>
+                    </a>
+                    <a href="https://www.codechef.com/users/monika_m" class="profile-link">
+                        <i class="fas fa-trophy"></i>
+                        <span>CodeChef</span>
+                    </a>
+                    <a href="https://www.hackerrank.com/profile/monika_m2024aids" class="profile-link">
+                        <i class="fab fa-hackerrank"></i>
+                        <span>HackerRank</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Contact Me</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Let's Connect!</h3>
+                    <p>I'm always open to discussing new opportunities, collaborations, or just having a chat about technology and AI.</p>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>monikashivan1311@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 72006 11502</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Coimbatore, Tamil Nadu, India</span>
+                    </div>
+                    <div class="social-links-contact">
+                        <a href="www.linkedin.com/in/monikam1311" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/MonikaM1311" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form" data-aos="fade-left">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Monika M. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
